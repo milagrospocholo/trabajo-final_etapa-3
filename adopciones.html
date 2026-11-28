@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patitas con Ayuda - Animales en adopción</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       ENCABEZADO (.encabezado)
+       ========================================== -->
+  <header class="encabezado">
+    <a href="index.html" class="encabezado__marca">PATITAS CON AYUDA</a>
+
+    <a href="index.html" class="logo">
+      <img src="imagen/logo.png.png" alt="Logo de Patitas con Ayuda" class="logo__imagen">
+    </a>
+
+    <nav class="nav-menu" aria-label="Navegación principal">
+      <a href="index.html" class="nav-menu__inicio" aria-label="Ir al inicio">
+        <img src="imagen/hogar.png" alt="Inicio" class="nav-menu__icono">
+      </a>
+
+      <details class="menu-desplegable">
+        <summary class="menu-desplegable__boton" aria-label="Abrir menú de secciones">
+          <img src="imagen/menu-hamburguesa (1).png" alt="Menú" class="nav-menu__icono">
+        </summary>
+        <ul class="menu-desplegable__lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="adopciones.html">Adopciones</a></li>
+          <li><a href="transito.html">Hogar de tránsito</a></li>
+          <li><a href="donaciones.html">Donaciones</a></li>
+          <li><a href="voluntariado.html">Voluntariado</a></li>
+        </ul>
+      </details>
+    </nav>
+  </header>
+
+  <!-- ==========================================
+       CONTENIDO PRINCIPAL (CSS Grid)
+       ========================================== -->
+  <main class="layout-principal">
+
+    <section id="adopciones" class="seccion-adopciones">
+      <h1 class="titulo-seccion">Animales en adopción</h1>
+
+      <div class="grilla-adopciones">
+
+        <!-- Tarjeta 1: Rocco -->
+        <div class="tarjeta-animal-contenedor">
+          <article class="tarjeta-animal">
+            <div class="tarjeta-animal__marco">
+              <img src="imagen/perrito 3.jpg" alt="Foto de Rocco" class="imagen-animal">
+            </div>
+            <div class="tarjeta-animal__contenido">
+              <h2 class="tarjeta-animal__nombre">ROCCO</h2>
+              <p class="tarjeta-animal__descripcion">
+                Rocco está esperando una segunda oportunidad para encontrar una familia que lo quiera y lo cuide para siempre. Sueña con tener un hogar donde nunca le falten amor, juegos y compañía. ¡Ayudanos a encontrar su familia ideal!
+              </p>
+              <a href="#modal-adopcion" class="boton boton--accion">ADOPTAR</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tarjeta 2: Luna -->
+        <div class="tarjeta-animal-contenedor">
+          <article class="tarjeta-animal">
+            <div class="tarjeta-animal__marco">
+              <img src="imagen/gatito 3.jpg" alt="Foto de Luna" class="imagen-animal">
+            </div>
+            <div class="tarjeta-animal__contenido">
+              <h2 class="tarjeta-animal__nombre">LUNA</h2>
+              <p class="tarjeta-animal__descripcion">
+                Luna fue encontrada solita en la calle, buscando un lugar seguro donde sentirse protegida. Hoy está esperando una familia. Es una gatita dulce y especial que sueña con encontrar a alguien con quien compartir muchos mimos y ronroneos.
+              </p>
+              <a href="#modal-adopcion" class="boton boton--accion">ADOPTAR</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tarjeta 3: Milo -->
+        <div class="tarjeta-animal-contenedor">
+          <article class="tarjeta-animal">
+            <div class="tarjeta-animal__marco">
+              <img src="imagen/perrito 1.jpg" alt="Foto de Milo" class="imagen-animal">
+            </div>
+            <div class="tarjeta-animal__contenido">
+              <h2 class="tarjeta-animal__nombre">MILO</h2>
+              <p class="tarjeta-animal__descripcion">
+                Milo fue rescatado de una casa donde vivía atado, sin la libertad que todo animal merece. Hoy busca una familia que le dé mucho amor y un hogar para siempre. Es muy juguetón, cariñoso y sociable. ¡Le encanta compartir momentos y recibir mimos!
+              </p>
+              <a href="#modal-adopcion" class="boton boton--accion">ADOPTAR</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Tarjeta 4: Miru -->
+        <div class="tarjeta-animal-contenedor">
+          <article class="tarjeta-animal">
+            <div class="tarjeta-animal__marco">
+              <img src="imagen/907371245_18464860255191578_5985919985746769651_n.jpg" alt="Foto de Miru" class="imagen-animal">
+            </div>
+            <div class="tarjeta-animal__contenido">
+              <h2 class="tarjeta-animal__nombre">MIRU</h2>
+              <p class="tarjeta-animal__descripcion">
+                Miru tiene 1 año y medio, es muy cariñosa, tranquila y compañera. Ama los mimos y se lleva bien con perros y gatos. Fue rescatada junto a sus bebés, que ya fueron adoptados, y ahora ella espera su familia para siempre.
+              </p>
+              <a href="#modal-adopcion" class="boton boton--accion">ADOPTAR</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       MODALES DE ADOPCIÓN (Solo CSS con :target)
+       ========================================== -->
+
+  <!-- Modal 1: Formulario Solicitud de adopción -->
+  <aside id="modal-adopcion" class="modal-contenedor" aria-label="Formulario de adopción">
+    <div class="modal-caja">
+      <a href="#adopciones" class="modal-cerrar" aria-label="Cerrar ventana">
+        <img src="imagen/cruz-pequena (1).png" alt="Cerrar">
+      </a>
+
+      <h2 class="modal-titulo">Solicitud de adopción</h2>
+      <p class="modal-descripcion">Completá tus datos y nos pondremos en contacto para coordinar la entrevista de adopción.</p>
+
+      <form class="formulario-contacto">
+        <div class="campo-grupo">
+          <label for="adopcion-nombre">Nombre Completo</label>
+          <input type="text" id="adopcion-nombre" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="adopcion-email">Email</label>
+          <input type="email" id="adopcion-email" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="adopcion-telefono">Teléfono / WhatsApp</label>
+          <input type="tel" id="adopcion-telefono" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="adopcion-localidad">Localidad</label>
+          <input type="text" id="adopcion-localidad" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="adopcion-vivienda">Tipo de vivienda (casa, depto, patio cerrado)</label>
+          <input type="text" id="adopcion-vivienda" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="adopcion-mascotas">¿Tenés otras mascotas?</label>
+          <input type="text" id="adopcion-mascotas" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="adopcion-ninos">¿Tenés niños?</label>
+          <input type="text" id="adopcion-ninos" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="adopcion-motivo">¿Por qué querés adoptar?</label>
+          <input type="text" id="adopcion-motivo" class="campo-texto">
+        </div>
+
+        <a href="#modal-exito-adopcion" class="boton boton--accion modal-boton">Enviar solicitud</a>
+      </form>
+    </div>
+  </aside>
+
+  <!-- Modal 2: Solicitud enviada con éxito (gatito asomándose) -->
+  <aside id="modal-exito-adopcion" class="modal-contenedor" aria-label="Confirmación de adopción">
+    <div class="modal-envoltorio">
+      <div class="animales-asomados animales-asomados--modal" aria-hidden="true">
+        <img src="imagen/Gatito atigrado asomándose.png" alt="" class="animal-asomado animal-asomado--gatito">
+      </div>
+      <div class="modal-caja modal-caja--centrada">
+        <a href="#adopciones" class="modal-cerrar" aria-label="Cerrar ventana">
+          <img src="imagen/cruz-pequena (1).png" alt="Cerrar">
+        </a>
+        <h2 class="modal-titulo modal-titulo--centrado">Solicitud enviada con éxito</h2>
+        <p class="modal-descripcion modal-descripcion--centrada">
+          Muchas gracias por tu compromiso. Recibimos tu postulación y nos pondremos en contacto con vos a la brevedad para coordinar la adopción.
+        </p>
+        <a href="index.html" class="boton boton--accion">Volver al inicio</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==========================================
+       PIE DE PÁGINA (.pie-pagina)
+       ========================================== -->
+  <footer class="pie-pagina">
+    <p><strong>Patitas con Ayuda</strong> — Rescate y adopción responsable.</p>
+    <p>Seguinos en Instagram: <strong>@patitasconayuda</strong></p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patitas con Ayuda - Voluntariado</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       ENCABEZADO (.encabezado)
+       ========================================== -->
+  <header class="encabezado">
+    <a href="index.html" class="encabezado__marca">PATITAS CON AYUDA</a>
+
+    <a href="index.html" class="logo">
+      <img src="imagen/logo.png.png" alt="Logo de Patitas con Ayuda" class="logo__imagen">
+    </a>
+
+    <nav class="nav-menu" aria-label="Navegación principal">
+      <a href="index.html" class="nav-menu__inicio" aria-label="Ir al inicio">
+        <img src="imagen/hogar.png" alt="Inicio" class="nav-menu__icono">
+      </a>
+
+      <details class="menu-desplegable">
+        <summary class="menu-desplegable__boton" aria-label="Abrir menú de secciones">
+          <img src="imagen/menu-hamburguesa (1).png" alt="Menú" class="nav-menu__icono">
+        </summary>
+        <ul class="menu-desplegable__lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="adopciones.html">Adopciones</a></li>
+          <li><a href="transito.html">Hogar de tránsito</a></li>
+          <li><a href="donaciones.html">Donaciones</a></li>
+          <li><a href="voluntariado.html">Voluntariado</a></li>
+        </ul>
+      </details>
+    </nav>
+  </header>
+
+  <!-- ==========================================
+       CONTENIDO PRINCIPAL (CSS Grid)
+       ========================================== -->
+  <main class="layout-principal">
+
+    <section id="voluntariado" class="seccion-voluntariado caja-blanca">
+      <h1 class="titulo-seccion">Voluntariado</h1>
+      <p class="seccion-donaciones__texto">
+        Tu tiempo también transforma vidas. Podés sumarte como voluntario según tu disponibilidad y ayudarnos en las tareas diarias del rescate.
+      </p>
+
+      <div class="grilla-info">
+        <article class="tarjeta-info">
+          <h2>Traslados</h2>
+          <p>Ayudanos a llevar a nuestros rescatados a controles veterinarios o a sus hogares.</p>
+        </article>
+
+        <article class="tarjeta-info">
+          <h2>Paseos y compañía</h2>
+          <p>Brindales tiempo de juego, paseos y cariño mientras esperan su familia.</p>
+        </article>
+
+        <article class="tarjeta-info">
+          <h2>Difusión en redes</h2>
+          <p>Compartí las publicaciones de adopción y ayudanos a llegar a más personas.</p>
+        </article>
+
+        <article class="tarjeta-info">
+          <h2>Jornadas de adopción</h2>
+          <p>Colaborá en la organización y atención durante nuestros encuentros presenciales.</p>
+        </article>
+      </div>
+
+      <a href="#modal-voluntariado" class="boton boton--accion">Quiero sumarme</a>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       MODAL DE VOLUNTARIADO (Solo CSS con :target)
+       ========================================== -->
+  <aside id="modal-voluntariado" class="modal-contenedor" aria-label="Información para voluntariado">
+    <div class="modal-envoltorio">
+      <div class="animales-asomados animales-asomados--modal" aria-hidden="true">
+        <img src="imagen/Gatito atigrado asomándose.png" alt="" class="animal-asomado animal-asomado--gatito">
+      </div>
+      <div class="modal-caja modal-caja--centrada">
+        <a href="#voluntariado" class="modal-cerrar" aria-label="Cerrar ventana">
+          <img src="imagen/cruz-pequena (1).png" alt="Cerrar">
+        </a>
+        <h2 class="modal-titulo modal-titulo--centrado">¡Gracias por querer sumarte!</h2>
+        <p class="modal-descripcion modal-descripcion--centrada">
+          El equipo de voluntariado es fundamental para sostener cada rescate. Escribinos y contanos en qué horarios o tareas te gustaría ayudar.
+        </p>
+
+        <div class="caja-instagram">
+          <h4>¿Querés ser voluntario?</h4>
+          <p>Contactanos por Instagram para coordinar y sumarte al equipo de Patitas con Ayuda.</p>
+          <p class="caja-instagram__usuario">
+            <img src="imagen/instagram (1).png" alt="Instagram" class="caja-instagram__icono">
+            <span>@patitasconayuda</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==========================================
+       PIE DE PÁGINA (.pie-pagina)
+       ========================================== -->
+  <footer class="pie-pagina">
+    <p><strong>Patitas con Ayuda</strong> — Rescate y adopción responsable.</p>
+    <p>Seguinos en Instagram: <strong>@patitasconayuda</strong></p>
+  </footer>
+
+</body>
+</html>

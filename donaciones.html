@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patitas con Ayuda - Donaciones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       ENCABEZADO (.encabezado)
+       ========================================== -->
+  <header class="encabezado">
+    <a href="index.html" class="encabezado__marca">PATITAS CON AYUDA</a>
+
+    <a href="index.html" class="logo">
+      <img src="imagen/logo.png.png" alt="Logo de Patitas con Ayuda" class="logo__imagen">
+    </a>
+
+    <nav class="nav-menu" aria-label="Navegación principal">
+      <a href="index.html" class="nav-menu__inicio" aria-label="Ir al inicio">
+        <img src="imagen/hogar.png" alt="Inicio" class="nav-menu__icono">
+      </a>
+
+      <details class="menu-desplegable">
+        <summary class="menu-desplegable__boton" aria-label="Abrir menú de secciones">
+          <img src="imagen/menu-hamburguesa (1).png" alt="Menú" class="nav-menu__icono">
+        </summary>
+        <ul class="menu-desplegable__lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="adopciones.html">Adopciones</a></li>
+          <li><a href="transito.html">Hogar de tránsito</a></li>
+          <li><a href="donaciones.html">Donaciones</a></li>
+          <li><a href="voluntariado.html">Voluntariado</a></li>
+        </ul>
+      </details>
+    </nav>
+  </header>
+
+  <!-- ==========================================
+       CONTENIDO PRINCIPAL (CSS Grid)
+       ========================================== -->
+  <main class="layout-principal">
+
+    <section id="donaciones" class="seccion-donaciones caja-blanca">
+      <h1 class="titulo-seccion">Cada aporte salva una vida</h1>
+      <p class="seccion-donaciones__texto">
+        Con tu ayuda podemos cubrir gastos veterinarios, alimentos, medicamentos y todo lo que nuestros rescatados necesitan para recuperarse y encontrar un hogar.
+      </p>
+
+      <div class="grilla-info">
+        <article class="tarjeta-info">
+          <h2>Donación económica</h2>
+          <p>Para cubrir gastos veterinarios y tratamientos.</p>
+        </article>
+
+        <article class="tarjeta-info">
+          <h2>Alimentos</h2>
+          <p>Para nuestros perros y gatos rescatados.</p>
+        </article>
+
+        <article class="tarjeta-info">
+          <h2>Medicamentos e insumos</h2>
+          <p>Para sus cuidados y recuperación.</p>
+        </article>
+
+        <article class="tarjeta-info">
+          <h2>Elementos de uso diario</h2>
+          <p>Mantas, cuchas, transportadora.</p>
+        </article>
+      </div>
+
+      <a href="#modal-donar" class="boton boton--accion">Donar ahora</a>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       MODAL DE DONACIONES (Solo CSS con :target)
+       ========================================== -->
+  <aside id="modal-donar" class="modal-contenedor" aria-label="Información para donar">
+    <div class="modal-envoltorio">
+      <div class="animales-asomados animales-asomados--modal" aria-hidden="true">
+        <img src="imagen/Perrito dorado asomándose alegremente.png" alt="" class="animal-asomado animal-asomado--perrito">
+      </div>
+      <div class="modal-caja modal-caja--centrada">
+        <a href="#donaciones" class="modal-cerrar" aria-label="Cerrar ventana">
+          <img src="imagen/cruz-pequena (1).png" alt="Cerrar">
+        </a>
+        <h2 class="modal-titulo modal-titulo--centrado">¡Gracias por querer ayudar!</h2>
+        <p class="modal-descripcion modal-descripcion--centrada">
+          Con tu donación podemos seguir rescatando, cuidando y acompañando a animales que lo necesitan. Ya sea dinero, alimento, medicamentos o elementos de cuidado, todo aporte hace la diferencia.
+        </p>
+
+        <div class="caja-instagram">
+          <h4>¿Querés colaborar?</h4>
+          <p>Contactanos por Instagram para coordinar tu donación y conocer qué necesitamos actualmente.</p>
+          <p class="caja-instagram__usuario">
+            <img src="imagen/instagram (1).png" alt="Instagram" class="caja-instagram__icono">
+            <span>@patitasconayuda</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==========================================
+       PIE DE PÁGINA (.pie-pagina)
+       ========================================== -->
+  <footer class="pie-pagina">
+    <p><strong>Patitas con Ayuda</strong> — Rescate y adopción responsable.</p>
+    <p>Seguinos en Instagram: <strong>@patitasconayuda</strong></p>
+  </footer>
+
+</body>
+</html>

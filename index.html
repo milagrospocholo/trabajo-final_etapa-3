@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patitas con Ayuda - Inicio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       ENCABEZADO (.encabezado)
+       ========================================== -->
+  <header class="encabezado">
+    <a href="index.html" class="encabezado__marca">PATITAS CON AYUDA</a>
+
+    <a href="index.html" class="logo">
+      <img src="imagen/logo.png.png" alt="Logo de Patitas con Ayuda" class="logo__imagen">
+    </a>
+
+    <nav class="nav-menu" aria-label="Navegación principal">
+      <a href="index.html" class="nav-menu__inicio" aria-label="Ir al inicio">
+        <img src="imagen/hogar.png" alt="Inicio" class="nav-menu__icono">
+      </a>
+
+      <details class="menu-desplegable">
+        <summary class="menu-desplegable__boton" aria-label="Abrir menú de secciones">
+          <img src="imagen/menu-hamburguesa (1).png" alt="Menú" class="nav-menu__icono">
+        </summary>
+        <ul class="menu-desplegable__lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="adopciones.html">Adopciones</a></li>
+          <li><a href="transito.html">Hogar de tránsito</a></li>
+          <li><a href="donaciones.html">Donaciones</a></li>
+          <li><a href="voluntariado.html">Voluntariado</a></li>
+        </ul>
+      </details>
+    </nav>
+  </header>
+
+  <!-- ==========================================
+       CONTENIDO PRINCIPAL (CSS Grid)
+       ========================================== -->
+  <main class="layout-principal">
+
+    <!-- 1. HERO / PORTADA -->
+    <section class="seccion-hero">
+      <div class="animales-asomados" aria-hidden="true">
+        <img src="imagen/Perrito dorado asomándose alegremente.png" alt="" class="animal-asomado animal-asomado--perrito">
+        <img src="imagen/Gatito atigrado asomándose.png" alt="" class="animal-asomado animal-asomado--gatito">
+      </div>
+
+      <div class="caja-blanca seccion-hero__caja">
+        <h1 class="seccion-hero__titulo">CAMBIÁ UNA VIDA, ADOPTÁ CON AMOR</h1>
+        <p class="seccion-hero__texto">
+          Rescatamos y rehabilitamos perros y gatos en situación de vulnerabilidad, brindándoles amor, cuidados y una segunda oportunidad. Buscamos hogares responsables donde puedan vivir una vida llena de cariño y protección.
+        </p>
+        <p class="seccion-hero__destacado">
+          Porque todos los animales merecen una segunda oportunidad.
+        </p>
+        <a href="adopciones.html" class="boton boton--accion">Ver animales en adopción</a>
+      </div>
+    </section>
+
+    <!-- 2. OTRAS FORMAS DE COLABORAR -->
+    <section class="seccion-ayuda caja-blanca">
+      <h2 class="titulo-seccion">Otras formas de colaborar</h2>
+
+      <div class="grilla-ayuda">
+        <article class="bloque-ayuda">
+          <h3>Hogar de tránsito</h3>
+          <p>Brindá un techo temporal mientras rehabilitamos a un rescatado y le encontramos una familia definitiva.</p>
+          <a href="transito.html" class="bloque-ayuda__enlace">Ver más...</a>
+        </article>
+
+        <article class="bloque-ayuda">
+          <h3>Donaciones</h3>
+          <p>Tu aporte económico o de alimento balanceado y medicamentos nos permite costear rescates y veterinarios.</p>
+          <a href="donaciones.html" class="bloque-ayuda__enlace">Ver más...</a>
+        </article>
+
+        <article class="bloque-ayuda">
+          <h3>Voluntariado</h3>
+          <p>Sumate a nuestro equipo para traslados, paseos, difusión en redes y jornadas de adopción.</p>
+          <a href="voluntariado.html" class="bloque-ayuda__enlace">Ver más...</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       PIE DE PÁGINA (.pie-pagina)
+       ========================================== -->
+  <footer class="pie-pagina">
+    <p><strong>Patitas con Ayuda</strong> — Rescate y adopción responsable.</p>
+    <p>Seguinos en Instagram: <strong>@patitasconayuda</strong></p>
+  </footer>
+
+</body>
+</html>

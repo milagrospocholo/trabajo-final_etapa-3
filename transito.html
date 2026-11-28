@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patitas con Ayuda - Hogar de tránsito</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       ENCABEZADO (.encabezado)
+       ========================================== -->
+  <header class="encabezado">
+    <a href="index.html" class="encabezado__marca">PATITAS CON AYUDA</a>
+
+    <a href="index.html" class="logo">
+      <img src="imagen/logo.png.png" alt="Logo de Patitas con Ayuda" class="logo__imagen">
+    </a>
+
+    <nav class="nav-menu" aria-label="Navegación principal">
+      <a href="index.html" class="nav-menu__inicio" aria-label="Ir al inicio">
+        <img src="imagen/hogar.png" alt="Inicio" class="nav-menu__icono">
+      </a>
+
+      <details class="menu-desplegable">
+        <summary class="menu-desplegable__boton" aria-label="Abrir menú de secciones">
+          <img src="imagen/menu-hamburguesa (1).png" alt="Menú" class="nav-menu__icono">
+        </summary>
+        <ul class="menu-desplegable__lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="adopciones.html">Adopciones</a></li>
+          <li><a href="transito.html">Hogar de tránsito</a></li>
+          <li><a href="donaciones.html">Donaciones</a></li>
+          <li><a href="voluntariado.html">Voluntariado</a></li>
+        </ul>
+      </details>
+    </nav>
+  </header>
+
+  <!-- ==========================================
+       CONTENIDO PRINCIPAL (CSS Grid)
+       ========================================== -->
+  <main class="layout-principal">
+
+    <section id="transito" class="seccion-transito caja-blanca">
+      <h1 class="titulo-seccion">Hogar de tránsito</h1>
+
+      <div class="collage-transito">
+        <img src="imagen/907371245_18464860255191578_5985919985746769651_n.jpg" alt="Miru" class="collage-transito__foto">
+        <img src="imagen/gatito 3.jpg" alt="Luna" class="collage-transito__foto">
+        <img src="imagen/perrito 1.jpg" alt="Milo" class="collage-transito__foto">
+        <img src="imagen/perrito 3.jpg" alt="Rocco" class="collage-transito__foto">
+      </div>
+
+      <h2 class="seccion-transito__subtitulo">Un hogar temporal puede cambiar una vida</h2>
+      <p class="seccion-transito__texto">
+        Un hogar de tránsito es mucho más que un lugar donde quedarse. Es una oportunidad para que un animal rescatado reciba amor, cuidados y protección mientras espera encontrar una familia definitiva.
+      </p>
+
+      <a href="#modal-transito" class="boton boton--accion">Llenar formulario</a>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       MODALES DE HOGAR DE TRÁNSITO (Solo CSS con :target)
+       ========================================== -->
+
+  <!-- Modal 1: Formulario Quiero ser hogar de tránsito -->
+  <aside id="modal-transito" class="modal-contenedor" aria-label="Formulario de hogar de tránsito">
+    <div class="modal-caja">
+      <a href="#transito" class="modal-cerrar" aria-label="Cerrar ventana">
+        <img src="imagen/cruz-pequena (1).png" alt="Cerrar">
+      </a>
+
+      <h2 class="modal-titulo">Quiero ser hogar de tránsito</h2>
+      <p class="modal-descripcion modal-descripcion--cursiva">
+        Completá el siguiente formulario y ayudanos a encontrar un lugar seguro y lleno de amor para nuestros rescatados.
+      </p>
+
+      <form class="formulario-contacto">
+        <div class="campo-grupo">
+          <label for="transito-nombre">Nombre Completo</label>
+          <input type="text" id="transito-nombre" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="transito-email">Email</label>
+          <input type="email" id="transito-email" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="transito-telefono">Teléfono / WhatsApp</label>
+          <input type="tel" id="transito-telefono" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="transito-localidad">Localidad</label>
+          <input type="text" id="transito-localidad" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="transito-vivienda">Tipo de vivienda (casa, depto, patio cerrado)</label>
+          <input type="text" id="transito-vivienda" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="transito-mascotas">¿Tenés otras mascotas?</label>
+          <input type="text" id="transito-mascotas" class="campo-texto">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="transito-ninos">¿Tenés niños?</label>
+          <input type="text" id="transito-ninos" class="campo-texto">
+        </div>
+
+        <a href="#modal-exito-transito" class="boton boton--accion modal-boton">Enviar solicitud</a>
+      </form>
+    </div>
+  </aside>
+
+  <!-- Modal 2: Solicitud enviada con éxito (perrito asomándose) -->
+  <aside id="modal-exito-transito" class="modal-contenedor" aria-label="Confirmación de hogar de tránsito">
+    <div class="modal-envoltorio">
+      <div class="animales-asomados animales-asomados--modal" aria-hidden="true">
+        <img src="imagen/Perrito dorado asomándose alegremente.png" alt="" class="animal-asomado animal-asomado--perrito">
+      </div>
+      <div class="modal-caja modal-caja--centrada">
+        <a href="#transito" class="modal-cerrar" aria-label="Cerrar ventana">
+          <img src="imagen/cruz-pequena (1).png" alt="Cerrar">
+        </a>
+        <h2 class="modal-titulo modal-titulo--centrado">Solicitud enviada con éxito</h2>
+        <p class="modal-descripcion modal-descripcion--centrada">
+          Muchas gracias por tu compromiso. Recibimos tu postulación y nos pondremos en contacto con vos a la brevedad para coordinar.
+        </p>
+        <a href="index.html" class="boton boton--accion">Volver al inicio</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==========================================
+       PIE DE PÁGINA (.pie-pagina)
+       ========================================== -->
+  <footer class="pie-pagina">
+    <p><strong>Patitas con Ayuda</strong> — Rescate y adopción responsable.</p>
+    <p>Seguinos en Instagram: <strong>@patitasconayuda</strong></p>
+  </footer>
+
+</body>
+</html>
